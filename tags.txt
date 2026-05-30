@@ -1,0 +1,6 @@
+tags are key value paired in terraform that is start with curley braces and end with curley braces.
+main work of tag to give easy view to user this which application and which team and which envirnment,
+and which subcription are atteched with this stoareg. with help user can cetegory billing as 
+per the teama and application, also this is used in automation aswell. lets suppose any cluster
+goes slow and we have less time if we give tag in these cases we can eaisly ideintified to resource
+if they have tags like managed by AKS with subcriptionID this.
